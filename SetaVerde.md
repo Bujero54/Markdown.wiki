@@ -3,3 +3,6 @@
 * Te suma +1 vida
 * Es difícil de encontrar
 
+| Primera aparición | Equivalencia |
+| ----------------- | ------------ |
+| Super Mario Bros  | 100 monedas  |
